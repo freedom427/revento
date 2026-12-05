@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+      :root{--green:#286449;--dark:#17251e;--bg:#f5f7f5}
+      *{box-sizing:border-box;margin:0;padding:0}
+      body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--dark)}
+      button,input,textarea,select{font:inherit}
+      button{cursor:pointer}
+      header{height:76px;background:white;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8eee9;position:sticky;top:0;z-index:5}
+      .logo{font-size:27px;font-weight:800;letter-spacing:-1.5px;color:var(--green)}
+      nav{display:flex;gap:25px}
+      nav a{text-decoration:none;color:#46534a;font-size:13px;font-weight:600}
+      .btn{border:0;border-radius:8px;padding:12px 18px;background:var(--green);color:white;font-weight:700}
+      .btn:hover{background:#1d4d37}
+      .hero{background:linear-gradient(110deg,#14291e,#396a4d);color:white;padding:75px 8%;min-height:320px}
+      .hero small{color:#b4d7bf;letter-spacing:3px;font-weight:700}
+      .hero h1{font-size:clamp(35px,6vw,58px);margin:18px 0;letter-spacing:-2px}
+      .hero p{color:#d7e5da;line-height:1.8;max-width:520px}
+      main{max-width:1200px;margin:auto;padding:45px 22px 75px}
+      .heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px}
+      h2{font-size:24px}
+      .sub{font-size:13px;color:#7b887e;margin-top:5px}
+      .filters{display:flex;gap:10px;margin-bottom:23px}
+      .filters input,.filters select{padding:13px;border:1px solid #e0e7e1;border-radius:8px;background:white}
+      .filters input{flex:1;min-width:100px}
+      .categories{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:35px}
+      .cat{padding:10px 15px;border:1px solid #dfe7df;border-radius:30px;background:white;font-size:12px}
+      .cat.active{background:var(--green);color:white}
+      .products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+      .product{background:white;border:1px solid #e9eee9;border-radius:12px;overflow:hidden}
+      .product img{width:100%;height:210px;object-fit:cover;background:#e8eee9}
+      .info{padding:15px}
+      .info h3{font-size:15px;margin:8px 0}
+      .tag{font-size:10px;color:var(--green);font-weight:800;text-transform:uppercase}
+      .price{font-size:19px;font-weight:800;margin-top:13px}
+      .state{font-size:11px;color:#7c887e;margin-top:5px}
+      .sold{color:#bd4d4d;font-weight:700}
+      .contact{display:block;text-decoration:none;text-align:center;margin-top:14px;padding:11px;background:#edf4ef;color:var(--green);border-radius:7px;font-size:12px;font-weight:700}
+      .contact:hover{background:#dcece0}
+      .empty{grid-column:1/-1;background:white;padding:40px;text-align:center;color:#78857b;border-radius:12px}
+      footer{background:var(--dark);color:white;padding:30px 7%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:12px}
+      footer p{color:#aab8ad}
+      .admin{display:none;background:white;border:1px solid #e2e9e3;border-radius:13px;padding:24px;margin-top:35px}
+      .admin.open{display:block}
+      .formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+      .field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}
+      .field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #dfe6df;border-radius:7px}
+      .field textarea{height:75px}
+      .full{grid-column:1/-1}
+      .adminlist{margin-top:25px}
+      .adminrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #edf0ed}
+      .adminrow button{padding:7px 10px;border:0;border-radius:6px;margin:2px}
+      .delete{background:#fce9e9;color:#a52e2e}
+      .edit{background:#edf3ee;color:var(--green)}
+      .status{background:#f4f0dc;color:#705b17}
+      .modal{display:none;position:fixed;inset:0;background:#0009;z-index:20;align-items:center;justify-content:center;padding:15px}
+      .modal.open{display:flex}
+      .modalbox{background:white;border-radius:13px;padding:25px;width:100%;max-width:420px}
+      .modalbox input{width:100%;padding:13px;border:1px solid #ddd;border-radius:7px;margin:15px 0}
+      .notice{font-size:11px;color:#79847c;line-height:1.6;margin-top:15px}
+      @media(max-width:850px){.products{grid-template-columns:repeat(2,1fr)}}
+      @media(max-width:550px){
+       header{padding:0 4%;height:auto;min-height:70px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+       nav{order:3;width:100%;justify-content:space-between;gap:8px}
+       nav a{font-size:11px}
+       .hero{padding:55px 7%}
+       main{padding:30px 13px}
+       .products{gap:10px}
+       .product img{height:145px}
+       .info{padding:10px}
+       .filters{flex-wrap:wrap}
+       .filters input{flex-basis:100%}
+       .formgrid{grid-template-columns:1fr}
+       .full{grid-column:auto}
+      }
